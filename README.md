@@ -2,6 +2,8 @@
 
 BMRI segments post-treatment glioma MRI into four regions, shows where the model is unsure, lets a reviewer correct and sign off each scan, and builds a volume timeline for each patient.
 
+Built by Aarti Raju.
+
 > Research prototype. Not a medical device. Outlined regions are MRI abnormalities, not proof of living tumor.
 
 **What it does**
@@ -68,7 +70,7 @@ Put a parcellation in SRI24 space at `backend/atlas/atlas.nii.gz`, with a CSV of
 python scripts/build_demo.py \
     --raw "/path/to/MU-Glioma-Post" \
     --clinical "/path/to/MU-Glioma-Post_ClinicalData-July2025.xlsx" \
-    --splits results/v2/splits.json \
+    --splits results/splits.json \
     --patients PatientID_0097 PatientID_0065 PatientID_0079 PatientID_0034
 cd frontend && npm run build              # static site in frontend/dist
 ```
@@ -87,7 +89,3 @@ The script segments every scan with the trained model, stores the dataset's expe
 - Inputs must be skull-stripped and co-registered. Raw clinical DICOM import isn't implemented.
 - Volumes and region overlap don't distinguish tumor from treatment effect.
 - Atlas overlap is approximate: tumors distort anatomy, and atlases describe an average brain.
-
-## Author
-
-Aarti Raju
