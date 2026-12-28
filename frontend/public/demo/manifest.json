@@ -1,0 +1,1610 @@
+{
+  "patients": [
+    {
+      "id": "MU0097",
+      "label": "MU patient 0097",
+      "notes": "Recorded diagnosis: GBM (grade 4), IDH1 wildtype, test-set patient, never seen in training",
+      "meta": {
+        "diagnosis": "GBM",
+        "grade": "4",
+        "idh": "IDH1 wildtype"
+      },
+      "events": [
+        {
+          "day": -8,
+          "label": "Surgery"
+        },
+        {
+          "day": 20,
+          "label": "Radiotherapy starts"
+        },
+        {
+          "day": 59,
+          "label": "Radiotherapy ends"
+        },
+        {
+          "day": 196,
+          "label": "Progression recorded"
+        }
+      ],
+      "visits": [
+        {
+          "id": "T1",
+          "label": "MRI 1",
+          "day": 85,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0097/T1/t1.nii.gz",
+            "t1c": "demo/MU0097/T1/t1c.nii.gz",
+            "t2": "demo/MU0097/T1/t2.nii.gz",
+            "flair": "demo/MU0097/T1/flair.nii.gz",
+            "mask_ai": "demo/MU0097/T1/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0097/T1/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0097/T1/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.25,
+              "SNFH": 123.871,
+              "ET": 8.778,
+              "RC": 51.166,
+              "TC": 9.028,
+              "WT": 132.899
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1334,
+              "mean_at_boundary": 0.4061,
+              "high_uncertainty_ml_fraction": 0.0534
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 12.6,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 119.986,
+              "ET": 5.999,
+              "RC": 49.588,
+              "TC": 5.999,
+              "WT": 125.985
+            },
+            "dice": {
+              "WT": 0.947,
+              "TC": 0.76,
+              "ET": 0.769,
+              "NETC": 0.0,
+              "SNFH": 0.94,
+              "RC": 0.923
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T2",
+          "label": "MRI 2",
+          "day": 154,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0097/T2/t1.nii.gz",
+            "t1c": "demo/MU0097/T2/t1c.nii.gz",
+            "t2": "demo/MU0097/T2/t2.nii.gz",
+            "flair": "demo/MU0097/T2/flair.nii.gz",
+            "mask_ai": "demo/MU0097/T2/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0097/T2/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0097/T2/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.046,
+              "SNFH": 47.173,
+              "ET": 7.815,
+              "RC": 28.121,
+              "TC": 7.861,
+              "WT": 55.034
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1266,
+              "mean_at_boundary": 0.3978,
+              "high_uncertainty_ml_fraction": 0.0393
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 11.9,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 42.187,
+              "ET": 10.063,
+              "RC": 26.961,
+              "TC": 10.063,
+              "WT": 52.25
+            },
+            "dice": {
+              "WT": 0.925,
+              "TC": 0.824,
+              "ET": 0.826,
+              "NETC": 0.0,
+              "SNFH": 0.929,
+              "RC": 0.96
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T3",
+          "label": "MRI 3",
+          "day": 196,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0097/T3/t1.nii.gz",
+            "t1c": "demo/MU0097/T3/t1c.nii.gz",
+            "t2": "demo/MU0097/T3/t2.nii.gz",
+            "flair": "demo/MU0097/T3/flair.nii.gz",
+            "mask_ai": "demo/MU0097/T3/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0097/T3/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0097/T3/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.052,
+              "SNFH": 51.647,
+              "ET": 9.448,
+              "RC": 21.317,
+              "TC": 9.5,
+              "WT": 61.147
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1455,
+              "mean_at_boundary": 0.3938,
+              "high_uncertainty_ml_fraction": 0.0515
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 6.9,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.024,
+              "SNFH": 45.609,
+              "ET": 10.703,
+              "RC": 20.974,
+              "TC": 10.727,
+              "WT": 56.336
+            },
+            "dice": {
+              "WT": 0.917,
+              "TC": 0.844,
+              "ET": 0.845,
+              "NETC": 0.368,
+              "SNFH": 0.913,
+              "RC": 0.952
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T4",
+          "label": "MRI 4",
+          "day": 254,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0097/T4/t1.nii.gz",
+            "t1c": "demo/MU0097/T4/t1c.nii.gz",
+            "t2": "demo/MU0097/T4/t2.nii.gz",
+            "flair": "demo/MU0097/T4/flair.nii.gz",
+            "mask_ai": "demo/MU0097/T4/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0097/T4/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0097/T4/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.184,
+              "SNFH": 62.87,
+              "ET": 18.27,
+              "RC": 15.441,
+              "TC": 18.454,
+              "WT": 81.324
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1486,
+              "mean_at_boundary": 0.381,
+              "high_uncertainty_ml_fraction": 0.0419
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 11.8,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.075,
+              "SNFH": 58.731,
+              "ET": 21.469,
+              "RC": 15.238,
+              "TC": 21.544,
+              "WT": 80.275
+            },
+            "dice": {
+              "WT": 0.935,
+              "TC": 0.883,
+              "ET": 0.884,
+              "NETC": 0.432,
+              "SNFH": 0.935,
+              "RC": 0.947
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T5",
+          "label": "MRI 5",
+          "day": 275,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0097/T5/t1.nii.gz",
+            "t1c": "demo/MU0097/T5/t1c.nii.gz",
+            "t2": "demo/MU0097/T5/t2.nii.gz",
+            "flair": "demo/MU0097/T5/flair.nii.gz",
+            "mask_ai": "demo/MU0097/T5/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0097/T5/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0097/T5/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 4.538,
+              "SNFH": 183.812,
+              "ET": 45.197,
+              "RC": 3.724,
+              "TC": 49.735,
+              "WT": 233.547
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1156,
+              "mean_at_boundary": 0.3628,
+              "high_uncertainty_ml_fraction": 0.0173
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 11.8,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.556,
+              "SNFH": 187.444,
+              "ET": 49.706,
+              "RC": 8.611,
+              "TC": 50.262,
+              "WT": 237.706
+            },
+            "dice": {
+              "WT": 0.951,
+              "TC": 0.882,
+              "ET": 0.919,
+              "NETC": 0.056,
+              "SNFH": 0.963,
+              "RC": 0.565
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T6",
+          "label": "MRI 6",
+          "day": 311,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0097/T6/t1.nii.gz",
+            "t1c": "demo/MU0097/T6/t1c.nii.gz",
+            "t2": "demo/MU0097/T6/t2.nii.gz",
+            "flair": "demo/MU0097/T6/flair.nii.gz",
+            "mask_ai": "demo/MU0097/T6/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0097/T6/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0097/T6/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.168,
+              "SNFH": 167.474,
+              "ET": 16.475,
+              "RC": 62.229,
+              "TC": 16.643,
+              "WT": 184.117
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1181,
+              "mean_at_boundary": 0.3853,
+              "high_uncertainty_ml_fraction": 0.037
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 6.8,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.03,
+              "SNFH": 173.666,
+              "ET": 15.887,
+              "RC": 66.061,
+              "TC": 15.917,
+              "WT": 189.583
+            },
+            "dice": {
+              "WT": 0.954,
+              "TC": 0.842,
+              "ET": 0.843,
+              "NETC": 0.303,
+              "SNFH": 0.956,
+              "RC": 0.94
+            }
+          },
+          "review": null
+        }
+      ]
+    },
+    {
+      "id": "MU0065",
+      "label": "MU patient 0065",
+      "notes": "Recorded diagnosis: GBM (grade 4), IDH1 wildtype, test-set patient, never seen in training",
+      "meta": {
+        "diagnosis": "GBM",
+        "grade": "4",
+        "idh": "IDH1 wildtype"
+      },
+      "events": [
+        {
+          "day": -27,
+          "label": "Surgery"
+        },
+        {
+          "day": -2,
+          "label": "Radiotherapy starts"
+        },
+        {
+          "day": 41,
+          "label": "Radiotherapy ends"
+        },
+        {
+          "day": 76,
+          "label": "Progression recorded"
+        }
+      ],
+      "visits": [
+        {
+          "id": "T1",
+          "label": "MRI 1",
+          "day": 62,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0065/T1/t1.nii.gz",
+            "t1c": "demo/MU0065/T1/t1c.nii.gz",
+            "t2": "demo/MU0065/T1/t2.nii.gz",
+            "flair": "demo/MU0065/T1/flair.nii.gz",
+            "mask_ai": "demo/MU0065/T1/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0065/T1/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0065/T1/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.067,
+              "SNFH": 99.777,
+              "ET": 2.37,
+              "RC": 3.537,
+              "TC": 2.437,
+              "WT": 102.214
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.0914,
+              "mean_at_boundary": 0.361,
+              "high_uncertainty_ml_fraction": 0.0191
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 7.1,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.001,
+              "SNFH": 93.875,
+              "ET": 2.614,
+              "RC": 2.873,
+              "TC": 2.615,
+              "WT": 96.49
+            },
+            "dice": {
+              "WT": 0.958,
+              "TC": 0.715,
+              "ET": 0.722,
+              "NETC": 0.0,
+              "SNFH": 0.957,
+              "RC": 0.716
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T2",
+          "label": "MRI 2",
+          "day": 76,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0065/T2/t1.nii.gz",
+            "t1c": "demo/MU0065/T2/t1c.nii.gz",
+            "t2": "demo/MU0065/T2/t2.nii.gz",
+            "flair": "demo/MU0065/T2/flair.nii.gz",
+            "mask_ai": "demo/MU0065/T2/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0065/T2/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0065/T2/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.949,
+              "SNFH": 138.559,
+              "ET": 24.162,
+              "RC": 4.423,
+              "TC": 25.111,
+              "WT": 163.67
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1065,
+              "mean_at_boundary": 0.3652,
+              "high_uncertainty_ml_fraction": 0.021
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 7.0,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 4.204,
+              "SNFH": 126.827,
+              "ET": 24.694,
+              "RC": 1.386,
+              "TC": 28.898,
+              "WT": 155.725
+            },
+            "dice": {
+              "WT": 0.951,
+              "TC": 0.908,
+              "ET": 0.948,
+              "NETC": 0.334,
+              "SNFH": 0.949,
+              "RC": 0.411
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T3",
+          "label": "MRI 3",
+          "day": 139,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0065/T3/t1.nii.gz",
+            "t1c": "demo/MU0065/T3/t1c.nii.gz",
+            "t2": "demo/MU0065/T3/t2.nii.gz",
+            "flair": "demo/MU0065/T3/flair.nii.gz",
+            "mask_ai": "demo/MU0065/T3/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0065/T3/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0065/T3/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.951,
+              "SNFH": 85.959,
+              "ET": 17.611,
+              "RC": 4.962,
+              "TC": 18.562,
+              "WT": 104.521
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1238,
+              "mean_at_boundary": 0.3563,
+              "high_uncertainty_ml_fraction": 0.0153
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 6.8,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 4.692,
+              "SNFH": 76.084,
+              "ET": 18.161,
+              "RC": 0.969,
+              "TC": 22.853,
+              "WT": 98.937
+            },
+            "dice": {
+              "WT": 0.925,
+              "TC": 0.876,
+              "ET": 0.947,
+              "NETC": 0.291,
+              "SNFH": 0.929,
+              "RC": 0.322
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T4",
+          "label": "MRI 4",
+          "day": 219,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0065/T4/t1.nii.gz",
+            "t1c": "demo/MU0065/T4/t1c.nii.gz",
+            "t2": "demo/MU0065/T4/t2.nii.gz",
+            "flair": "demo/MU0065/T4/flair.nii.gz",
+            "mask_ai": "demo/MU0065/T4/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0065/T4/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0065/T4/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 7.822,
+              "SNFH": 157.217,
+              "ET": 40.658,
+              "RC": 2.886,
+              "TC": 48.48,
+              "WT": 205.697
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1287,
+              "mean_at_boundary": 0.3624,
+              "high_uncertainty_ml_fraction": 0.0215
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 6.8,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 9.818,
+              "SNFH": 150.939,
+              "ET": 40.339,
+              "RC": 1.457,
+              "TC": 50.157,
+              "WT": 201.096
+            },
+            "dice": {
+              "WT": 0.961,
+              "TC": 0.965,
+              "ET": 0.962,
+              "NETC": 0.843,
+              "SNFH": 0.951,
+              "RC": 0.571
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T5",
+          "label": "MRI 5",
+          "day": 346,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0065/T5/t1.nii.gz",
+            "t1c": "demo/MU0065/T5/t1c.nii.gz",
+            "t2": "demo/MU0065/T5/t2.nii.gz",
+            "flair": "demo/MU0065/T5/flair.nii.gz",
+            "mask_ai": "demo/MU0065/T5/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0065/T5/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0065/T5/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 6.922,
+              "SNFH": 188.674,
+              "ET": 27.563,
+              "RC": 5.979,
+              "TC": 34.485,
+              "WT": 223.159
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1248,
+              "mean_at_boundary": 0.379,
+              "high_uncertainty_ml_fraction": 0.0314
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 11.9,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 11.538,
+              "SNFH": 183.714,
+              "ET": 29.547,
+              "RC": 1.087,
+              "TC": 41.085,
+              "WT": 224.799
+            },
+            "dice": {
+              "WT": 0.959,
+              "TC": 0.894,
+              "ET": 0.921,
+              "NETC": 0.703,
+              "SNFH": 0.96,
+              "RC": 0.296
+            }
+          },
+          "review": null
+        }
+      ]
+    },
+    {
+      "id": "MU0079",
+      "label": "MU patient 0079",
+      "notes": "Recorded diagnosis: GBM (grade 4), IDH1 wildtype, test-set patient, never seen in training",
+      "meta": {
+        "diagnosis": "GBM",
+        "grade": "4",
+        "idh": "IDH1 wildtype"
+      },
+      "events": [
+        {
+          "day": -24,
+          "label": "Surgery"
+        },
+        {
+          "day": 17,
+          "label": "Radiotherapy starts"
+        },
+        {
+          "day": 57,
+          "label": "Radiotherapy ends"
+        },
+        {
+          "day": 67,
+          "label": "Progression recorded"
+        }
+      ],
+      "visits": [
+        {
+          "id": "T1",
+          "label": "MRI 1",
+          "day": 68,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0079/T1/t1.nii.gz",
+            "t1c": "demo/MU0079/T1/t1c.nii.gz",
+            "t2": "demo/MU0079/T1/t2.nii.gz",
+            "flair": "demo/MU0079/T1/flair.nii.gz",
+            "mask_ai": "demo/MU0079/T1/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0079/T1/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0079/T1/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 9.559,
+              "SNFH": 180.988,
+              "ET": 26.483,
+              "RC": 0.373,
+              "TC": 36.042,
+              "WT": 217.03
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1047,
+              "mean_at_boundary": 0.3568,
+              "high_uncertainty_ml_fraction": 0.0113
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 11.9,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 10.12,
+              "SNFH": 173.108,
+              "ET": 26.036,
+              "RC": 0.0,
+              "TC": 36.156,
+              "WT": 209.264
+            },
+            "dice": {
+              "WT": 0.973,
+              "TC": 0.978,
+              "ET": 0.958,
+              "NETC": 0.934,
+              "SNFH": 0.966,
+              "RC": 0.0
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T2",
+          "label": "MRI 2",
+          "day": 93,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0079/T2/t1.nii.gz",
+            "t1c": "demo/MU0079/T2/t1c.nii.gz",
+            "t2": "demo/MU0079/T2/t2.nii.gz",
+            "flair": "demo/MU0079/T2/flair.nii.gz",
+            "mask_ai": "demo/MU0079/T2/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0079/T2/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0079/T2/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 3.184,
+              "SNFH": 177.716,
+              "ET": 9.445,
+              "RC": 0.582,
+              "TC": 12.629,
+              "WT": 190.345
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.0939,
+              "mean_at_boundary": 0.3572,
+              "high_uncertainty_ml_fraction": 0.0101
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 12.0,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.005,
+              "SNFH": 167.185,
+              "ET": 10.155,
+              "RC": 3.795,
+              "TC": 10.16,
+              "WT": 177.345
+            },
+            "dice": {
+              "WT": 0.957,
+              "TC": 0.809,
+              "ET": 0.914,
+              "NETC": 0.0,
+              "SNFH": 0.961,
+              "RC": 0.14
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T3",
+          "label": "MRI 3",
+          "day": 105,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0079/T3/t1.nii.gz",
+            "t1c": "demo/MU0079/T3/t1c.nii.gz",
+            "t2": "demo/MU0079/T3/t2.nii.gz",
+            "flair": "demo/MU0079/T3/flair.nii.gz",
+            "mask_ai": "demo/MU0079/T3/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0079/T3/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0079/T3/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 4.254,
+              "SNFH": 151.197,
+              "ET": 17.795,
+              "RC": 0.533,
+              "TC": 22.049,
+              "WT": 173.246
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1037,
+              "mean_at_boundary": 0.3595,
+              "high_uncertainty_ml_fraction": 0.0097
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 11.8,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.124,
+              "SNFH": 139.338,
+              "ET": 18.205,
+              "RC": 4.77,
+              "TC": 18.329,
+              "WT": 157.667
+            },
+            "dice": {
+              "WT": 0.943,
+              "TC": 0.866,
+              "ET": 0.954,
+              "NETC": 0.052,
+              "SNFH": 0.949,
+              "RC": 0.2
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T4",
+          "label": "MRI 4",
+          "day": 156,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0079/T4/t1.nii.gz",
+            "t1c": "demo/MU0079/T4/t1c.nii.gz",
+            "t2": "demo/MU0079/T4/t2.nii.gz",
+            "flair": "demo/MU0079/T4/flair.nii.gz",
+            "mask_ai": "demo/MU0079/T4/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0079/T4/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0079/T4/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.039,
+              "SNFH": 74.465,
+              "ET": 5.496,
+              "RC": 10.384,
+              "TC": 5.535,
+              "WT": 80.0
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1382,
+              "mean_at_boundary": 0.3664,
+              "high_uncertainty_ml_fraction": 0.0196
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 11.9,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 67.395,
+              "ET": 6.196,
+              "RC": 10.36,
+              "TC": 6.196,
+              "WT": 73.591
+            },
+            "dice": {
+              "WT": 0.892,
+              "TC": 0.863,
+              "ET": 0.865,
+              "NETC": 0.0,
+              "SNFH": 0.886,
+              "RC": 0.956
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T5",
+          "label": "MRI 5",
+          "day": 210,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0079/T5/t1.nii.gz",
+            "t1c": "demo/MU0079/T5/t1c.nii.gz",
+            "t2": "demo/MU0079/T5/t2.nii.gz",
+            "flair": "demo/MU0079/T5/flair.nii.gz",
+            "mask_ai": "demo/MU0079/T5/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0079/T5/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0079/T5/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 3.581,
+              "SNFH": 198.389,
+              "ET": 25.137,
+              "RC": 0.361,
+              "TC": 28.718,
+              "WT": 227.107
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.1012,
+              "mean_at_boundary": 0.3603,
+              "high_uncertainty_ml_fraction": 0.0157
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 12.1,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.052,
+              "SNFH": 191.886,
+              "ET": 26.126,
+              "RC": 4.496,
+              "TC": 26.178,
+              "WT": 218.064
+            },
+            "dice": {
+              "WT": 0.961,
+              "TC": 0.886,
+              "ET": 0.942,
+              "NETC": 0.019,
+              "SNFH": 0.967,
+              "RC": 0.142
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T6",
+          "label": "MRI 6",
+          "day": 429,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0079/T6/t1.nii.gz",
+            "t1c": "demo/MU0079/T6/t1c.nii.gz",
+            "t2": "demo/MU0079/T6/t2.nii.gz",
+            "flair": "demo/MU0079/T6/flair.nii.gz",
+            "mask_ai": "demo/MU0079/T6/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0079/T6/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0079/T6/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 10.81,
+              "SNFH": 141.626,
+              "ET": 63.339,
+              "RC": 1.754,
+              "TC": 74.149,
+              "WT": 215.775
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.129,
+              "mean_at_boundary": 0.3639,
+              "high_uncertainty_ml_fraction": 0.0269
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 12.1,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 13.463,
+              "SNFH": 138.416,
+              "ET": 64.758,
+              "RC": 0.378,
+              "TC": 78.221,
+              "WT": 216.637
+            },
+            "dice": {
+              "WT": 0.97,
+              "TC": 0.963,
+              "ET": 0.949,
+              "NETC": 0.831,
+              "SNFH": 0.963,
+              "RC": 0.126
+            }
+          },
+          "review": null
+        }
+      ]
+    },
+    {
+      "id": "MU0034",
+      "label": "MU patient 0034",
+      "notes": "Recorded diagnosis: GBM (grade 4), IDH1-mutant, test-set patient, never seen in training",
+      "meta": {
+        "diagnosis": "GBM",
+        "grade": "4",
+        "idh": "IDH1-mutant"
+      },
+      "events": [
+        {
+          "day": -11,
+          "label": "Surgery"
+        },
+        {
+          "day": 113,
+          "label": "Progression recorded"
+        }
+      ],
+      "visits": [
+        {
+          "id": "T1",
+          "label": "MRI 1",
+          "day": 113,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0034/T1/t1.nii.gz",
+            "t1c": "demo/MU0034/T1/t1c.nii.gz",
+            "t2": "demo/MU0034/T1/t2.nii.gz",
+            "flair": "demo/MU0034/T1/flair.nii.gz",
+            "mask_ai": "demo/MU0034/T1/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0034/T1/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0034/T1/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 3.321,
+              "SNFH": 7.956,
+              "ET": 18.369,
+              "RC": 1.622,
+              "TC": 21.69,
+              "WT": 29.646
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.2848,
+              "mean_at_boundary": 0.4319,
+              "high_uncertainty_ml_fraction": 0.1254
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 12.1,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 4.196,
+              "ET": 1.153,
+              "RC": 26.297,
+              "TC": 1.153,
+              "WT": 5.349
+            },
+            "dice": {
+              "WT": 0.236,
+              "TC": 0.05,
+              "ET": 0.059,
+              "NETC": 0.0,
+              "SNFH": 0.56,
+              "RC": 0.116
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T2",
+          "label": "MRI 2",
+          "day": 175,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0034/T2/t1.nii.gz",
+            "t1c": "demo/MU0034/T2/t1c.nii.gz",
+            "t2": "demo/MU0034/T2/t2.nii.gz",
+            "flair": "demo/MU0034/T2/flair.nii.gz",
+            "mask_ai": "demo/MU0034/T2/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0034/T2/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0034/T2/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.012,
+              "SNFH": 14.508,
+              "ET": 0.638,
+              "RC": 5.559,
+              "TC": 0.65,
+              "WT": 15.158
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.3064,
+              "mean_at_boundary": 0.4141,
+              "high_uncertainty_ml_fraction": 0.041
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 12.3,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 8.539,
+              "ET": 0.93,
+              "RC": 10.177,
+              "TC": 0.93,
+              "WT": 9.469
+            },
+            "dice": {
+              "WT": 0.668,
+              "TC": 0.67,
+              "ET": 0.666,
+              "NETC": 0.0,
+              "SNFH": 0.658,
+              "RC": 0.682
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T3",
+          "label": "MRI 3",
+          "day": 217,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0034/T3/t1.nii.gz",
+            "t1c": "demo/MU0034/T3/t1c.nii.gz",
+            "t2": "demo/MU0034/T3/t2.nii.gz",
+            "flair": "demo/MU0034/T3/flair.nii.gz",
+            "mask_ai": "demo/MU0034/T3/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0034/T3/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0034/T3/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 4.386,
+              "ET": 0.0,
+              "RC": 0.233,
+              "TC": 0.0,
+              "WT": 4.386
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.277,
+              "mean_at_boundary": 0.4033,
+              "high_uncertainty_ml_fraction": 0.0469
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 7.0,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 8.466,
+              "ET": 0.043,
+              "RC": 15.581,
+              "TC": 0.043,
+              "WT": 8.509
+            },
+            "dice": {
+              "WT": 0.661,
+              "TC": 0.0,
+              "ET": 0.0,
+              "NETC": null,
+              "SNFH": 0.663,
+              "RC": 0.028
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T4",
+          "label": "MRI 4",
+          "day": 295,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0034/T4/t1.nii.gz",
+            "t1c": "demo/MU0034/T4/t1c.nii.gz",
+            "t2": "demo/MU0034/T4/t2.nii.gz",
+            "flair": "demo/MU0034/T4/flair.nii.gz",
+            "mask_ai": "demo/MU0034/T4/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0034/T4/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0034/T4/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 5.554,
+              "ET": 0.0,
+              "RC": 0.137,
+              "TC": 0.0,
+              "WT": 5.554
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.245,
+              "mean_at_boundary": 0.3909,
+              "high_uncertainty_ml_fraction": 0.0508
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 7.2,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 9.761,
+              "ET": 0.004,
+              "RC": 15.358,
+              "TC": 0.004,
+              "WT": 9.765
+            },
+            "dice": {
+              "WT": 0.712,
+              "TC": 0.0,
+              "ET": 0.0,
+              "NETC": null,
+              "SNFH": 0.712,
+              "RC": 0.016
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T5",
+          "label": "MRI 5",
+          "day": 377,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0034/T5/t1.nii.gz",
+            "t1c": "demo/MU0034/T5/t1c.nii.gz",
+            "t2": "demo/MU0034/T5/t2.nii.gz",
+            "flair": "demo/MU0034/T5/flair.nii.gz",
+            "mask_ai": "demo/MU0034/T5/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0034/T5/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0034/T5/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 12.251,
+              "ET": 0.002,
+              "RC": 1.019,
+              "TC": 0.002,
+              "WT": 12.253
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.2002,
+              "mean_at_boundary": 0.39,
+              "high_uncertainty_ml_fraction": 0.0383
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 7.3,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 15.664,
+              "ET": 0.014,
+              "RC": 15.954,
+              "TC": 0.014,
+              "WT": 15.678
+            },
+            "dice": {
+              "WT": 0.813,
+              "TC": 0.0,
+              "ET": 0.0,
+              "NETC": null,
+              "SNFH": 0.813,
+              "RC": 0.12
+            }
+          },
+          "review": null
+        },
+        {
+          "id": "T6",
+          "label": "MRI 6",
+          "day": 640,
+          "status": "ready",
+          "files": {
+            "t1": "demo/MU0034/T6/t1.nii.gz",
+            "t1c": "demo/MU0034/T6/t1c.nii.gz",
+            "t2": "demo/MU0034/T6/t2.nii.gz",
+            "flair": "demo/MU0034/T6/flair.nii.gz",
+            "mask_ai": "demo/MU0034/T6/mask_ai.nii.gz",
+            "mask_ref": "demo/MU0034/T6/mask_ref.nii.gz",
+            "uncertainty": "demo/MU0034/T6/uncertainty.nii.gz"
+          },
+          "ai": {
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 15.791,
+              "ET": 0.097,
+              "RC": 7.243,
+              "TC": 0.097,
+              "WT": 15.888
+            },
+            "regions": [],
+            "uncertainty": {
+              "mean_in_lesion": 0.2212,
+              "mean_at_boundary": 0.4053,
+              "high_uncertainty_ml_fraction": 0.0411
+            },
+            "voxel_spacing_mm": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "model": {
+              "name": "BMRI ResUNet3D",
+              "version": "v2-20261226",
+              "tta": true
+            },
+            "runtime_s": 7.0,
+            "device": "mps"
+          },
+          "reference": {
+            "source": "Neuroradiologist-refined outline (MU-Glioma-Post)",
+            "volumes_ml": {
+              "NETC": 0.0,
+              "SNFH": 20.602,
+              "ET": 0.095,
+              "RC": 17.401,
+              "TC": 0.095,
+              "WT": 20.697
+            },
+            "dice": {
+              "WT": 0.817,
+              "TC": 0.062,
+              "ET": 0.062,
+              "NETC": null,
+              "SNFH": 0.818,
+              "RC": 0.584
+            }
+          },
+          "review": null
+        }
+      ]
+    }
+  ],
+  "dataset": "MU-Glioma-Post (The Cancer Imaging Archive, CC BY 4.0), held-out test patients",
+  "synthetic": false,
+  "labels": [
+    {
+      "value": 1,
+      "key": "NETC",
+      "name": "Non-enhancing tumor core",
+      "color": [
+        255,
+        196,
+        0
+      ]
+    },
+    {
+      "value": 2,
+      "key": "SNFH",
+      "name": "Surrounding FLAIR hyperintensity",
+      "color": [
+        0,
+        200,
+        255
+      ]
+    },
+    {
+      "value": 3,
+      "key": "ET",
+      "name": "Enhancing tissue",
+      "color": [
+        255,
+        60,
+        90
+      ]
+    },
+    {
+      "value": 4,
+      "key": "RC",
+      "name": "Resection cavity",
+      "color": [
+        160,
+        120,
+        255
+      ]
+    }
+  ],
+  "has_reference": true
+}

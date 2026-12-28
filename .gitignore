@@ -1,0 +1,26 @@
+# data and models: never commit patient data or large files
+*.nii
+*.nii.gz
+!frontend/public/demo/**/*.nii.gz
+*.npz
+*.zip
+backend/store/
+backend/models/*.pt
+backend/atlas/
+synthetic_data/
+data/
+runs/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# node
+frontend/node_modules/
+frontend/dist/
+
+# os/editor
+.DS_Store
+.vscode/
